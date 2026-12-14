@@ -1,0 +1,1 @@
+Optional: add a licensed audio file named wedding-music.mp3 here. Music starts only after the visitor taps Play music.

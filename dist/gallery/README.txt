@@ -1,0 +1,1 @@
+Replace this folder's sample filenames with your own photo-1.jpg through photo-4.jpg.
